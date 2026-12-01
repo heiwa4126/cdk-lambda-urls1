@@ -28,7 +28,7 @@
 		"hono": "^4.13.21"
 	},
 	"devDependencies": {
-		"@types/node": "26.6.5",
+		"@types/node": "26.6.6",
 		"aws-cdk": "2.1149.0",
 		"cdk-nag": "^3.0.2",
 		"cdkoutputs2sh": "^0.0.2",
