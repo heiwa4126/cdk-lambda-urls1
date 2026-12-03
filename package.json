@@ -20,7 +20,8 @@
 		"check": "oxfmt && oxlint --fix",
 		"hello": ". var/outputs.sh && curl \"${CDK_CDKLAMBDAURLS1STACK_LAMBDA1FUNCTIONURL}hello\"",
 		"security": "trivy fs --skip-dirs node_modules,cdk.out . && trivy config --skip-dirs node_modules,cdk.out .",
-		"audit": "pnpm audit && trivy fs --scanners vuln package.json"
+		"audit": "pnpm audit && trivy fs --scanners vuln package.json",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"aws-cdk-lib": "2.278.0",
